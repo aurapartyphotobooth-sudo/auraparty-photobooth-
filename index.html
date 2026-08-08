@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Aura Party Photobooth — premium photobooth service for weddings, birthdays, corporate events, parties and more across the GTA.">
+  <meta name="theme-color" content="#050505">
+  <title>Aura Party Photobooth | Premium Photo Booth Service</title>
+  <style>
+    :root{--bg:#050505;--card:#111;--text:#f7f7f7;--muted:#b9b9b9;--pink:#ff2d9a;--cyan:#18d8ff;--yellow:#ffe600;--purple:#a83cff;--line:#292929;--max:1180px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#fff;color:#171717;line-height:1.6}a{color:inherit;text-decoration:none}img{max-width:100%;display:block}
+    .container{width:min(var(--max),calc(100% - 40px));margin:auto}.nav{position:sticky;top:0;z-index:20;background:rgba(5,5,5,.94);backdrop-filter:blur(10px);border-bottom:1px solid #222}.nav-inner{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{font-weight:900;color:#fff;letter-spacing:.4px}.brand span{background:linear-gradient(90deg,var(--yellow),var(--cyan),var(--pink));-webkit-background-clip:text;background-clip:text;color:transparent}.nav-links{display:flex;gap:24px;color:#ddd;font-size:14px;font-weight:700}.nav-links a:hover{color:#fff}.menu{display:none;color:#fff;background:none;border:0;font-size:25px}
+    .hero{background:radial-gradient(circle at 80% 15%,#27203c 0,#090909 35%,#050505 72%);color:#fff;padding:76px 0 70px;overflow:hidden}.hero-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}.eyebrow{font-size:13px;letter-spacing:3px;color:var(--cyan);font-weight:800;text-transform:uppercase}.hero h1{font-size:clamp(42px,6vw,76px);line-height:.98;margin:16px 0 24px;letter-spacing:-2px}.gradient{background:linear-gradient(90deg,#ffe600,#21e4ff,#a83cff,#ff2d9a);-webkit-background-clip:text;background-clip:text;color:transparent}.hero p{font-size:18px;color:#d5d5d5;max-width:600px}.cta-row{display:flex;flex-wrap:wrap;gap:14px;margin-top:30px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:14px 22px;border-radius:999px;font-weight:900;border:1px solid transparent;transition:.2s}.btn-primary{background:linear-gradient(90deg,#ffe600,#18d8ff,#ff2d9a);color:#050505}.btn-secondary{border-color:#555;color:#fff}.btn:hover{transform:translateY(-2px)}
+    .hero-art{position:relative}.hero-art:before{content:"";position:absolute;inset:8% -5% -8%;background:linear-gradient(135deg,rgba(255,230,0,.22),rgba(24,216,255,.14),rgba(255,45,154,.2));filter:blur(45px);z-index:0}.hero-art img{position:relative;z-index:1;width:100%;border-radius:24px;box-shadow:0 25px 70px rgba(0,0,0,.55);border:1px solid #333}
+    .price-strip{background:#0a0a0a;color:#fff;border-top:1px solid #262626;border-bottom:1px solid #262626}.price-inner{display:flex;align-items:center;justify-content:center;gap:18px;padding:20px;text-align:center}.price-inner strong{font-size:28px;color:#fff}.price-inner span{color:#aaa}.price-badge{color:#050505!important;background:linear-gradient(90deg,#ffe600,#18d8ff,#ff2d9a);padding:8px 16px;border-radius:999px;font-weight:900!important}
+    section{padding:82px 0}.section-head{text-align:center;max-width:760px;margin:0 auto 45px}.section-head h2{font-size:clamp(32px,4vw,48px);margin:0 0 12px}.section-head p{color:#666;margin:0}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.card{background:#fff;border:1px solid #e7e7e7;border-radius:20px;padding:30px;box-shadow:0 10px 30px rgba(0,0,0,.05)}.icon{font-size:30px;margin-bottom:12px}.card h3{margin:0 0 8px;font-size:23px}.card p{margin:0;color:#666}
+    .pricing{background:#f5f5f5}.price-card{max-width:720px;margin:auto;background:#080808;color:#fff;border-radius:28px;padding:42px;box-shadow:0 25px 70px rgba(0,0,0,.15);border:1px solid #2d2d2d}.price-card-top{display:flex;justify-content:space-between;gap:25px;align-items:flex-start}.price-card h3{font-size:32px;margin:0}.amount{font-size:52px;line-height:1;font-weight:900;background:linear-gradient(90deg,#ffe600,#18d8ff,#ff2d9a);-webkit-background-clip:text;background-clip:text;color:transparent;white-space:nowrap}.amount small{font-size:15px;color:#aaa;background:none;-webkit-text-fill-color:#aaa}.features{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:28px 0 30px;padding:0;list-style:none}.features li:before{content:"✓";color:#18d8ff;font-weight:900;margin-right:9px}.note{color:#aaa;font-size:14px}
+    .promo{background:#050505;color:#fff}.promo-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}.promo h2{font-size:clamp(34px,4vw,54px);margin:0 0 15px}.promo p{color:#c8c8c8}.promo img{border-radius:24px;border:1px solid #333;box-shadow:0 25px 60px rgba(0,0,0,.5)}
+    .booking{background:#fff}.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}.contact-box{border:1px solid #e5e5e5;border-radius:22px;padding:30px}.contact-box h3{margin-top:0}.contact-item{margin:14px 0;color:#555}.contact-item strong{display:block;color:#111}.footer{background:#050505;color:#aaa;text-align:center;padding:28px 20px;border-top:1px solid #222;font-size:14px}
+    @media(max-width:850px){.hero-grid,.promo-grid,.contact-grid{grid-template-columns:1fr}.hero{padding-top:50px}.cards{grid-template-columns:1fr}.nav-links{display:none}.menu{display:block}.nav-links.open{display:flex;position:absolute;left:20px;right:20px;top:68px;background:#0b0b0b;border:1px solid #222;border-radius:14px;padding:18px;flex-direction:column;gap:14px}.price-card-top{flex-direction:column}.features{grid-template-columns:1fr}.price-inner{flex-direction:column;gap:8px}}
+  </style>
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="#home">Aura <span>Party Photobooth</span></a>
+      <button class="menu" aria-label="Open menu" aria-expanded="false" onclick="toggleMenu()">☰</button>
+      <nav class="nav-links" id="navLinks">
+        <a href="#home">Home</a><a href="#services">Services</a><a href="#pricing">Pricing</a><a href="#gallery">Gallery</a><a href="#booking">Book</a><a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow">Premium Photobooth Service in the GTA</div>
+          <h1>Capture. <span class="gradient">Smile.</span> Celebrate.</h1>
+          <p>Make your event unforgettable with fun, high-quality photos and memories that last a lifetime.</p>
+          <div class="cta-row"><a class="btn btn-primary" href="#booking">Book Your Photobooth</a><a class="btn btn-secondary" href="tel:16475636520">Call 647-563-6520</a></div>
+        </div>
+        <div class="hero-art"><img src="photobooth-promo.png" alt="Aura Party Photobooth premium service promotion"></div>
+      </div>
+    </section>
+
+    <div class="price-strip"><div class="container price-inner"><span class="price-badge">POPULAR PACKAGE</span><strong>$350 + HST</strong><span>Digital + Prints</span></div></div>
+
+    <section id="services">
+      <div class="container">
+        <div class="section-head"><h2>Everything You Need for a Great Event</h2><p>Premium photobooth experiences for weddings, birthdays, corporate events, parties and more.</p></div>
+        <div class="cards">
+          <article class="card"><div class="icon">📸</div><h3>Unlimited Photos</h3><p>Keep the camera rolling and let your guests capture as many memories as they like.</p></article>
+          <article class="card"><div class="icon">📲</div><h3>Instant Sharing</h3><p>Make it easy for guests to share their favourite moments digitally.</p></article>
+          <article class="card"><div class="icon">🖼️</div><h3>Digital + Prints</h3><p>Get digital memories plus prints to take home and enjoy right away.</p></article>
+          <article class="card"><div class="icon">✨</div><h3>Custom Templates</h3><p>Create a look that fits your celebration, theme or brand.</p></article>
+          <article class="card"><div class="icon">🎭</div><h3>Fun Props</h3><p>Bring personality and energy to your photos with fun event-ready props.</p></article>
+          <article class="card"><div class="icon">🙋</div><h3>Professional Attendant</h3><p>Friendly on-site support to keep the experience smooth and fun.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing" class="pricing">
+      <div class="container">
+        <div class="section-head"><h2>Simple, Memorable Pricing</h2><p>A premium package designed to give your guests both instant keepsakes and digital memories.</p></div>
+        <div class="price-card">
+          <div class="price-card-top"><div><h3>Digital + Prints Package</h3><p class="note">Perfect for weddings, birthdays, corporate events, parties & more.</p></div><div class="amount">$350 <small>+ HST</small></div></div>
+          <ul class="features"><li>Unlimited photos</li><li>Instant digital sharing</li><li>Custom photo templates</li><li>Fun props</li><li>Digital copies</li><li>On-site professional attendant</li></ul>
+          <a class="btn btn-primary" href="#booking">Reserve Your Date</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery" class="promo">
+      <div class="container promo-grid">
+        <div><div class="eyebrow">See the Experience</div><h2>Bring the photobooth to your next celebration.</h2><p>From elegant weddings to lively birthday parties and corporate events, Aura Party Photobooth helps guests capture moments they will want to keep.</p><div class="cta-row"><a class="btn btn-primary" href="#booking">Let's Make Your Event One to Remember</a></div></div>
+        <img src="photobooth-promo.png" alt="Aura Party Photobooth event promotion showing the booth and guests">
+      </div>
+    </section>
+
+    <section id="booking" class="booking">
+      <div class="container">
+        <div class="section-head"><h2>Book Your Event</h2><p>Ready to reserve the $350 + HST Digital + Prints package? Contact us with your event details.</p></div>
+        <div class="contact-grid">
+          <div class="contact-box"><h3>Reserve Your Date</h3><p class="contact-item"><strong>Phone</strong><a href="tel:16475636520">647-563-6520</a></p><p class="contact-item"><strong>Email</strong><a href="mailto:aurapartyphotobooth@gmail.com">aurapartyphotobooth@gmail.com</a></p><p class="contact-item"><strong>Package</strong>$350 + HST — Digital + Prints</p><a class="btn btn-primary" href="mailto:aurapartyphotobooth@gmail.com?subject=Photobooth%20Booking%20Inquiry">Email to Book</a></div>
+          <div class="contact-box"><h3>Serving the GTA</h3><p class="contact-item">Mississauga, Kitchener, Hamilton, Niagara and the Greater GTA.</p><p class="contact-item">Dates fill fast — reserve today and let's make your event one to remember!</p><a class="btn btn-secondary" style="background:#050505;color:#fff" href="tel:16475636520">Call Now</a></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" style="padding-top:0"><div class="container" style="text-align:center"><p><strong>Aura Party Photobooth</strong> · <a href="mailto:aurapartyphotobooth@gmail.com">aurapartyphotobooth@gmail.com</a> · <a href="tel:16475636520">647-563-6520</a></p></div></section>
+  </main>
+
+  <footer class="footer">© 2026 Aura Party Photobooth. All rights reserved.</footer>
+  <script>
+    function toggleMenu(){const n=document.getElementById('navLinks');const b=document.querySelector('.menu');n.classList.toggle('open');b.setAttribute('aria-expanded',n.classList.contains('open'));}
+    document.querySelectorAll('#navLinks a').forEach(a=>a.addEventListener('click',()=>document.getElementById('navLinks').classList.remove('open')));
+  </script>
+</body>
+</html>
